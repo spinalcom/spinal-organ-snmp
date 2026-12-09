@@ -19,7 +19,7 @@ const spinalConnectorService = SpinalConnectorService.getInstance();
 
 const connectorInfo: IConnectorInfo = {
     name: organName,
-    type: SpinalOrganSNMP.typeName,
+    type: SpinalOrganSNMP.TYPE,
     path: path.normalize(`${organFolderPath}/${organName}.conf`),
     model: new SpinalOrganSNMP(organName)
 }

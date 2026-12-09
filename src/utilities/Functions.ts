@@ -109,7 +109,7 @@ export const SpinalListnerCallback = async (spinalListenerModel: SpinalSNMPListe
 
 }
 
-export const SpinalPilotCallback = async (spinalPilotModel: SpinalSNMPPilot, organModel: SpinalOrganSNMP): Promise<void> => {
+export const SpinalPilotCallback = async (spinalPilotModel: SpinalSNMPPilot, organModel: SpinalOrganSNMP): Promise<void | boolean> => {
     await WaitModelReady();
     const organMatched = await checkIfItsSameOrgan(organModel, spinalPilotModel);
     if (!organMatched) return;
@@ -133,7 +133,7 @@ export const SpinalPilotCallback = async (spinalPilotModel: SpinalSNMPPilot, org
     await spinalPilot.sendPilotRequest();
 }
 
-async function checkIfItsSameOrgan(organ: SpinalOrganSNMP, modelReceived: SpinalSNMPDiscover | SpinalSNMPListener | SpinalSNMPPilot): Promise<SpinalOrganSNMP | void> {
+async function checkIfItsSameOrgan(organ: SpinalOrganSNMP, modelReceived: SpinalSNMPDiscover | SpinalSNMPListener | SpinalSNMPPilot): Promise<SpinalNode | false> {
     let organNode: SpinalNode = await modelReceived?.getOrgan();
 
     if (organNode instanceof SpinalNode) {

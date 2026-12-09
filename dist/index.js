@@ -15,7 +15,7 @@ const connect = spinal_core_connectorjs_type_1.spinalCore.connect(url);
 const spinalConnectorService = spinal_connector_service_1.SpinalConnectorService.getInstance();
 const connectorInfo = {
     name: organName,
-    type: spinal_model_snmp_1.SpinalOrganSNMP.typeName,
+    type: spinal_model_snmp_1.SpinalOrganSNMP.TYPE,
     path: path.normalize(`${organFolderPath}/${organName}.conf`),
     model: new spinal_model_snmp_1.SpinalOrganSNMP(organName)
 };

@@ -127,7 +127,7 @@ class SpinalDiscover extends EventEmitter {
         }
     }
 
-    private async _discoverNetwork(network: SpinalSNMPNetwork): Promise<SpinalSNMPDiscover> {
+    private async _discoverNetwork(network: SpinalSNMPNetwork): Promise<IOidTreeNode> {
         const mibData = await this._getMibDataAsJson(network);
         const ip = network.address.get();
         const discoverResult = await SnmpUtils.getInstance().discover(ip, "public", mibData);
@@ -194,8 +194,8 @@ class SpinalDiscover extends EventEmitter {
         return !_discoverModel || _discoverModel.state?.get() !== STATES.discovering;
     }
 
-    private _formatDiscoverResultAsTree(discoverResult: any, network: SpinalSNMPNetwork) {
-        return {
+    private _formatDiscoverResultAsTree(discoverResult: any, network: SpinalSNMPNetwork): IOidTreeNode {
+        return <IOidTreeNode>{
             oid: network.address?.get(),
             name: network.name?.get(),
             address: network.address?.get(),

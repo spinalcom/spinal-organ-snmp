@@ -12,6 +12,6 @@ export declare function bindModels(organModel: SpinalOrganSNMP): Promise<void>;
 export declare function wait(ms: number): Promise<void>;
 export declare const SpinalDiscoverCallback: (spinalDisoverModel: SpinalSNMPDiscover, organModel: SpinalOrganSNMP) => Promise<void | boolean>;
 export declare const SpinalListnerCallback: (spinalListenerModel: SpinalSNMPListener, organModel: SpinalOrganSNMP) => Promise<void>;
-export declare const SpinalPilotCallback: (spinalPilotModel: SpinalSNMPPilot, organModel: SpinalOrganSNMP) => Promise<void>;
+export declare const SpinalPilotCallback: (spinalPilotModel: SpinalSNMPPilot, organModel: SpinalOrganSNMP) => Promise<void | boolean>;
 export declare const WaitModelReady: () => Promise<any>;
 export declare const connectionErrorCallback: (err?: Error) => void;

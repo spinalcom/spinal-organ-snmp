@@ -1,7 +1,7 @@
 import { EventEmitter } from "node:events";
 import { IOidsItem, IProfile, IOidTreeNode, NodeToUpdate } from "../types";
 import { SpinalContext, SpinalNode } from "spinal-model-graph";
-import { SpinalSNMPListner } from "spinal-model-snmp";
+import { SpinalSNMPListener } from "spinal-model-snmp";
 import SnmpUtils from "../utilities/SnmpUtils";
 import { SpinalBmsEndpoint } from "spinal-model-bmsnetwork";
 import SpinalServiceTimeseries from "spinal-model-timeseries";
@@ -18,7 +18,7 @@ class SpinalDevice extends EventEmitter {
     private _organ: SpinalNode;
     private _network: SpinalNode;
     private _snmpReceiver: snmp.Receiver; // to be defined when we implement the COV monitoring
-    public listenerModel: SpinalSNMPListner;
+    public listenerModel: SpinalSNMPListener;
 
     public deviceNode: SpinalNode;
     public profileData: IProfile;
@@ -26,7 +26,7 @@ class SpinalDevice extends EventEmitter {
     public allEndpoints: { [key: string]: SpinalNode } = {};
 
 
-    public constructor(context: SpinalContext, organ: SpinalNode, network: SpinalNode, deviceNode: SpinalNode, listenerModel: SpinalSNMPListner, profileData: IProfile) {
+    public constructor(context: SpinalContext, organ: SpinalNode, network: SpinalNode, deviceNode: SpinalNode, listenerModel: SpinalSNMPListener, profileData: IProfile) {
         super();
 
         this._context = context;
