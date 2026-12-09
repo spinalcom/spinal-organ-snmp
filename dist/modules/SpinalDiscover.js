@@ -1,11 +1,14 @@
 "use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.SpinalDiscover = void 0;
 const node_events_1 = require("node:events");
 const spinal_connector_service_1 = require("spinal-connector-service");
 const spinal_model_snmp_1 = require("spinal-model-snmp");
 const config_1 = require("../config");
-const SnmpUtils_1 = require("../utilities/SnmpUtils");
+const SnmpUtils_1 = __importDefault(require("../utilities/SnmpUtils"));
 const types_1 = require("../types");
 const uuid_1 = require("uuid");
 const spinal_model_graph_1 = require("spinal-model-graph");

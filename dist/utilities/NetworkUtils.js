@@ -1,9 +1,12 @@
 "use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.SpinalNetworkUtils = void 0;
 const node_events_1 = require("node:events");
-const SpinalDevice_1 = require("../modules/SpinalDevice");
-const profile_service_1 = require("./profile_service");
+const SpinalDevice_1 = __importDefault(require("../modules/SpinalDevice"));
+const profile_service_1 = __importDefault(require("./profile_service"));
 class SpinalNetworkUtils extends node_events_1.EventEmitter {
     constructor() {
         super();

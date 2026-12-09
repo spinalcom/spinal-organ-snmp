@@ -1,6 +1,8 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.PM2Management = void 0;
+// import = require: pm2 exports an instance whose methods are on its prototype, which a namespace import
+// (esModuleInterop, always on since TypeScript 6) would not copy
 const pm2 = require("pm2");
 class PM2Management {
     constructor() { }

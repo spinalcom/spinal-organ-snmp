@@ -1,4 +1,4 @@
-import * as pm2 from 'pm2';
+import pm2 = require('pm2');
 export declare class PM2Management {
     private static _instance;
     private constructor();

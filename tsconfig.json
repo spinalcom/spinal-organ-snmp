@@ -1,6 +1,9 @@
 {
 	"compilerOptions": {
-		"module": "CommonJS",
+		"module": "node20",
+		"moduleResolution": "node16",
+		"types": ["node"],
+		"strict": false,
 		"noImplicitAny": false,
 		"noImplicitReturns": false,
 		"noImplicitThis": true,
@@ -9,7 +12,6 @@
 		"declarationDir": "declarations",
 		"rootDir": "./src",
 		"resolveJsonModule": true,
-		"baseUrl": "server",
 		"outDir": "dist",
 		"target": "es2020",
 		"skipLibCheck": true,

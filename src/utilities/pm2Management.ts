@@ -1,4 +1,6 @@
-import * as pm2 from 'pm2';
+// import = require: pm2 exports an instance whose methods are on its prototype, which a namespace import
+// (esModuleInterop, always on since TypeScript 6) would not copy
+import pm2 = require('pm2');
 
 export class PM2Management {
     private static _instance: PM2Management;

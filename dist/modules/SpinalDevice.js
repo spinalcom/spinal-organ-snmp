@@ -1,10 +1,13 @@
 "use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.SpinalDevice = void 0;
 const node_events_1 = require("node:events");
-const SnmpUtils_1 = require("../utilities/SnmpUtils");
+const SnmpUtils_1 = __importDefault(require("../utilities/SnmpUtils"));
 const spinal_model_bmsnetwork_1 = require("spinal-model-bmsnetwork");
-const spinal_model_timeseries_1 = require("spinal-model-timeseries");
+const spinal_model_timeseries_1 = __importDefault(require("spinal-model-timeseries"));
 const spinal_env_viewer_graph_service_1 = require("spinal-env-viewer-graph-service");
 const transformTreeToGraph_1 = require("../utilities/transformTreeToGraph");
 const timeSeries = new spinal_model_timeseries_1.default();

@@ -11,10 +11,11 @@
   "author": "",
   "license": "ISC",
   "description": "",
+  "engines": {
+    "node": ">=24"
+  },
   "devDependencies": {
-    "@types/dotenv": "^6.1.1",
-    "@types/typescript": "^0.4.29",
-    "nodemon": "^3.1.11",
+    "nodemon": "^3.1.14",
     "ts-node": "^10.9.2"
   },
   "spinalDependencies": {
@@ -28,11 +29,18 @@
     "spinal-connector-service": "spinal-connector-service"
   },
   "dependencies": {
-    "@datastructures-js/priority-queue": "^6.3.5",
-    "@types/node": "^25.0.10",
-    "net-snmp": "^3.26.1",
-    "pm2": "^6.0.14",
-    "typescript": "^5.9.3",
-    "uuid": "^13.0.0"
+    "@datastructures-js/priority-queue": "^6.4.0",
+    "@types/node": "^24.19.4",
+    "dotenv": "^18.0.10",
+    "net-snmp": "^3.29.3",
+    "pm2": "^7.1.4",
+    "q": "^1.5.1",
+    "typescript": "^6.0.3",
+    "uuid": "^14.0.3"
+  },
+  "overrides": {
+    "nodemon": {
+      "minimatch": "^11.0.12"
+    }
   }
 }

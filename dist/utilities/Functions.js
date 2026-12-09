@@ -1,4 +1,7 @@
 "use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.connectionErrorCallback = exports.WaitModelReady = exports.SpinalPilotCallback = exports.SpinalListnerCallback = exports.SpinalDiscoverCallback = void 0;
 exports.bindModels = bindModels;
@@ -7,9 +10,9 @@ const spinal_core_connectorjs_type_1 = require("spinal-core-connectorjs_type");
 const Q = require("q");
 const spinal_model_snmp_1 = require("spinal-model-snmp");
 const spinal_model_graph_1 = require("spinal-model-graph");
-const SpinalDiscover_1 = require("../modules/SpinalDiscover");
-const SpinalPilot_1 = require("../modules/SpinalPilot");
-const SpinalMonitoring_1 = require("../modules/SpinalMonitoring");
+const SpinalDiscover_1 = __importDefault(require("../modules/SpinalDiscover"));
+const SpinalPilot_1 = __importDefault(require("../modules/SpinalPilot"));
+const SpinalMonitoring_1 = __importDefault(require("../modules/SpinalMonitoring"));
 /**
  * Binds the organ models (discover, pilot, listener) to their respective callbacks
  * @param organModel

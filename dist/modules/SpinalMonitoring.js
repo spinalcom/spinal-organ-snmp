@@ -1,7 +1,10 @@
 "use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.SpinalMonitoring = void 0;
-const NetworkUtils_1 = require("../utilities/NetworkUtils");
+const NetworkUtils_1 = __importDefault(require("../utilities/NetworkUtils"));
 const spinal_connector_service_1 = require("spinal-connector-service");
 const priority_queue_1 = require("@datastructures-js/priority-queue");
 const Functions_1 = require("../utilities/Functions");
